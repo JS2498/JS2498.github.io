@@ -1,8 +1,8 @@
 ---
 layout: post
-title: 'Contraction Property of Bellman Operator with contraction factor $\gamma &lt; 1$'
+title: "Contraction Property of Bellman Operator with contraction factor γ < 1"
 date: 2022-02-20 18:00:00
-description: This blog post shows that the Bellman Operator used in value iteration is a contraction operator with contraction $\gamma<1$ and with respect to the $l_{\infty}$-norm.
+description: This blog post shows that the Bellman Operator used in value iteration is a contraction operator with contraction factor γ < 1 with respect to the ℓ∞-norm.
 tags: ReinforcementLearning
 categories: rl-posts
 authors:

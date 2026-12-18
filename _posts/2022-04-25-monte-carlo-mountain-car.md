@@ -2,7 +2,7 @@
 layout: post
 title: Monte-Carlo Algorithm with Reward Reshaping for Mountain Car gym environment
 date: 2022-04-25 18:00:00
-description: This blog post explains the On-policy Every-Visit Monte-Carlo algorithm and its implementation in *MountainCar-v0* openai-gym environment.
+description: This blog post explains the On-policy Every-Visit Monte-Carlo algorithm and its implementation in the MountainCar-v0 OpenAI Gym environment.
 tags: ReinforcementLearning
 categories: rl-posts
 ---
