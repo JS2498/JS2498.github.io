@@ -1,0 +1,33 @@
+// Site-specific overrides (kept separate from upstream al-folio files).
+
+// Justify the bio on the about page.
+.post .clearfix p {
+  text-align: justify;
+  hyphens: auto;
+}
+
+// Year badges on the projects page: use the theme colour, as the CV does.
+.projects-list .badge {
+  color: var(--global-card-bg-color) !important;
+  background-color: var(--global-theme-color) !important;
+}
+
+// Project context line (competition / hackathon) under the title.
+.projects-list .project-summary {
+  font-size: 0.95rem;
+  font-style: italic;
+  color: var(--global-text-color-light);
+}
+
+// Wide display equations scroll inside the column instead of widening the page on mobile.
+mjx-container[jax="CHTML"][display="true"] {
+  overflow-x: auto;
+  overflow-y: hidden;
+  max-width: 100%;
+}
+
+// Long single-word headings (e.g. tag archive "ReinforcementLearning") wrap instead of overflowing on phones.
+h1,
+h2 {
+  overflow-wrap: break-word;
+}

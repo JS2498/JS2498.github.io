@@ -1,5 +1,6 @@
 ---
 layout: post
+title: White Circle Halo Competition submissions
 date: 2026-12-14 00:00:00+0530
 inline: true
 related_posts: false

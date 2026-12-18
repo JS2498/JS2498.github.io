@@ -1,5 +1,6 @@
 ---
 layout: post
+title: Winner, 2023 NIST and ITU AI/ML Challenge
 date: 2023-12-07 00:00:00+0530
 inline: true
 related_posts: false

@@ -1,11 +1,11 @@
 {
   "basics": {
     "name": "Jayanth S",
-    "label": "AI/ML Research Specialist",
+    "label": "Research Specialist, Nokia Standards",
     "image": "",
     "email": "jayanths2498@gmail.com",
     "url": "https://js2498.github.io",
-    "summary": "AI/ML Research Specialist at Nokia Standards working on deep learning models for wireless communications, including neural receivers and channel estimation. Experienced in neural network training, model evaluation, ML experimentation pipelines and LLM workflows for extracting and comparing simulation results. Research interests include reinforcement learning, LLM post-training and stochastic optimization.",
+    "summary": "Research Specialist at Nokia Standards working on deep learning models for wireless communications, including neural receivers and channel estimation. Experienced in neural network training, model evaluation, ML experimentation pipelines and LLM workflows for extracting and comparing simulation results. Research interests include reinforcement learning, LLM post-training and stochastic optimization.",
     "location": {
       "city": "Bengaluru",
       "countryCode": "IN",
@@ -84,7 +84,7 @@
   "education": [
     {
       "institution": "Indian Institute of Technology, Dharwad",
-      "location": "Dharwad, Karnataka, India",
+      "location": "Dharwad",
       "url": "https://www.iitdh.ac.in/",
       "area": "Electrical Engineering",
       "studyType": "MS (Research)",
@@ -95,7 +95,7 @@
     },
     {
       "institution": "PES Institute of Technology, Bangalore South Campus",
-      "location": "Bengaluru, Karnataka, India",
+      "location": "Bengaluru",
       "url": "https://www.pes.edu/",
       "area": "Electronics and Communication Engineering",
       "studyType": "B.E.",
@@ -159,7 +159,7 @@
       "publisher": "IEEE Transactions on Wireless Communications (also IEEE ICC 2022)",
       "releaseDate": "2022-09-01",
       "url": "https://ieeexplore.ieee.org/document/9896777",
-      "summary": "CMDP-based policy for minimizing age of processed information in fading MAC with local/edge processing. Conference version at IEEE ICC 2022 (doi:10.1109/ICC45855.2022.9839192)."
+      "summary": "CMDP-based policy for minimizing age of processed information in fading MAC with local/edge processing. Conference version at IEEE ICC 2022."
     },
     {
       "name": "Age of Information Minimization with Power and Distortion Constraints in Multiple Access Channels",
@@ -227,8 +227,8 @@
   ],
   "projects": [
     {
-      "name": "Reproduce with ML Intern Hackathon: LoRA Variants and Learning Rate Sensitivity",
-      "summary": "AI-assisted reproduction.",
+      "name": "LoRA Variants and Learning Rate Sensitivity",
+      "summary": "Reproduce with ML Intern Hackathon · AI-assisted reproduction",
       "startDate": "2026-12-02",
       "endDate": "2026-12-02",
       "url": "https://huggingface.co/spaces/Neurips-2026-MLIntern-Repro/lora-lr-repro",
@@ -238,8 +238,8 @@
       ]
     },
     {
-      "name": "Reproduce with ML Intern Hackathon: Chain-of-Thought Generalization",
-      "summary": "AI-assisted reproduction.",
+      "name": "Chain-of-Thought Generalization",
+      "summary": "Reproduce with ML Intern Hackathon · AI-assisted reproduction",
       "startDate": "2026-12-02",
       "endDate": "2026-12-02",
       "url": "https://huggingface.co/spaces/Neurips-2026-MLIntern-Repro/cot-ood-repro",
@@ -249,8 +249,8 @@
       ]
     },
     {
-      "name": "Secure or Secure-Looking? Online GRPO (Halo)",
-      "summary": "White Circle Halo Competition. AI-assisted experiments using the Halo framework.",
+      "name": "Secure or Secure-Looking? Reward Hacking under Online GRPO",
+      "summary": "White Circle Halo Competition · AI-assisted experiments using the Halo framework",
       "startDate": "2026-12-01",
       "endDate": "2026-12-01",
       "url": "https://secure-or-secure-looking-only.lovable.app",
@@ -261,8 +261,8 @@
       ]
     },
     {
-      "name": "Improving LLM Abstention Using DPO (Halo)",
-      "summary": "White Circle Halo Competition. AI-assisted experiments using the Halo framework.",
+      "name": "Improving LLM Abstention Using DPO",
+      "summary": "White Circle Halo Competition · AI-assisted experiments using the Halo framework",
       "startDate": "2026-12-01",
       "endDate": "2026-12-01",
       "url": "https://dpo-teaches-inkling-2-mini-to-say-i-dont-know.lovable.app",
@@ -272,8 +272,8 @@
       ]
     },
     {
-      "name": "Accelerating LoRA Post-Training for Inkling-2-Mini (Halo)",
-      "summary": "White Circle Halo Competition. AI-assisted experiments using the Halo framework.",
+      "name": "Accelerating LoRA Post-Training for Inkling-2-Mini",
+      "summary": "White Circle Halo Competition · AI-assisted experiments using the Halo framework",
       "startDate": "2026-12-01",
       "endDate": "2026-12-01",
       "url": "https://fasterlorapost-trainingforinkling-2-mini.lovable.app",
@@ -284,7 +284,7 @@
     },
     {
       "name": "MandiPriceLive",
-      "summary": "Agricultural market price platform.",
+      "summary": "Agricultural market price platform, built by directing AI coding agents",
       "startDate": "2026-06-01",
       "url": "https://mandipricelive.in",
       "highlights": [
@@ -292,8 +292,8 @@
       ]
     },
     {
-      "name": "nanoQwen: Language Model Implementation and Training",
-      "summary": "Qwen3-style decoder-only Transformer in PyTorch.",
+      "name": "nanoQwen",
+      "summary": "Language model implementation and training",
       "startDate": "2026-04-29",
       "url": "https://github.com/JS2498/nanoQwen",
       "highlights": [
@@ -305,7 +305,7 @@
     },
     {
       "name": "Policy Gradient Algorithms for Atari Games",
-      "summary": "Policy gradient algorithms for Atari game environments.",
+      "summary": "Course project, Reinforcement Learning (CS420), IIT Dharwad",
       "startDate": "2022-01-02",
       "url": "https://github.com/JS2498/CS420-Reinforcement-Learning/tree/main/Mini_project",
       "highlights": [
@@ -315,7 +315,7 @@
     },
     {
       "name": "Model-Free Training of End-to-End Communication Systems",
-      "summary": "Autoencoder-based end-to-end communication system.",
+      "summary": "Paper implementation",
       "startDate": "2022-01-01",
       "url": "https://github.com/JS2498/Model_Free_E2E_Communication",
       "highlights": [

@@ -2,7 +2,7 @@
 layout: about
 title: about
 permalink: /
-subtitle: AI/ML Research Specialist @ <a href='https://www.nokia.com/networks/'>Nokia</a> Standards
+subtitle: Research Specialist @ <a href='https://www.nokia.com/networks/'>Nokia Standards</a>
 
 profile:
   align: right
@@ -16,7 +16,7 @@ selected_papers: true # includes a list of papers marked as "selected={true}"
 social: true # includes social icons at the bottom of the page
 ---
 
-I'm an **AI/ML Research Specialist** at [Nokia Standards](https://www.nokia.com/networks/), where I train and evaluate deep learning models for 6G wireless communications: CNN-based neural receivers, channel estimation and nonlinear distortion compensation. Much of the work is ML engineering: debugging exported models layer by layer, migrating a simulation and ML library from TensorFlow to PyTorch with numerical checks across 18 workflows, and building a test suite of about 2,000 tests.
+I'm a **Research Specialist** at [Nokia Standards](https://www.nokia.com/networks/), where I train and evaluate deep learning models for 6G wireless communications: CNN-based neural receivers, channel estimation and nonlinear distortion compensation. Much of the work is ML engineering: debugging exported models layer by layer, migrating a simulation and ML library from TensorFlow to PyTorch with numerical checks across 18 workflows, and building a test suite of about 2,000 tests.
 
 Outside work I focus on **LLMs and post-training**. I implemented a Qwen3-style Transformer from scratch ([nanoQwen](https://github.com/JS2498/nanoQwen)), checked it against Hugging Face logits, and ran pretraining and SFT on it. I have also studied reward hacking under online GRPO, trained a model with DPO to abstain instead of guessing, measured a 1.36× LoRA training speedup on an H200, and reproduced LoRA-variant and chain-of-thought generalization results. See [projects](/projects/).
 

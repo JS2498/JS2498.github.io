@@ -1,4 +1,4 @@
-<div class="publications">
+<div class="publications projects-list">
   <ul class="card-text font-weight-light list-group list-group-flush">
     {% assign projects = site.data.resume.projects | sort: 'startDate' | reverse %}
     {% for project in projects %}
@@ -16,6 +16,9 @@
                 {{ project.name }}
               {% endif %}
             </h6>
+            {% if project.summary %}
+              <p class="project-summary ml-1 ml-md-4 mb-1">{{ project.summary }}</p>
+            {% endif %}
             <ul class="items ml-1 ml-md-4">
               {% for item in project.highlights %}
                 <li>

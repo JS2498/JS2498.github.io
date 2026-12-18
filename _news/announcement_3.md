@@ -1,5 +1,6 @@
 ---
 layout: post
+title: RIS channel estimation patent published
 date: 2025-09-18 00:00:00+0530
 inline: true
 related_posts: false
