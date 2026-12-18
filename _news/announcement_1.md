@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-Won the **Depth Estimation using mmWave AI/ML challenge - 2023** organised by NIST (National Institute of Standards and Technology, USA) and ITU (International Telecommunication Union). <a href="https://www.youtube.com/live/JOxtQ7YKUbU?si=cERqOIF1Jaob3Iwc&t=2297">Presentation link</a>
+Won the **2023 NIST and ITU AI/ML Challenge** on depth map estimation in 6G mmWave systems. [Presentation](https://www.youtube.com/live/JOxtQ7YKUbU?t=2297s)
